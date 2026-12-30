@@ -1,0 +1,1 @@
+# Code-Alpha_Disease-prediction-from-medical-data
